@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.9.1](https://github.com/nihal1294/chronosolve/compare/v0.9.0...v0.9.1) (2026-12-29)
+
+### Security and compatibility
+
+* Updated Papa Parse to 5.7.2 to prevent certain quoted CSV files from freezing the import screen. [Security advisory](https://github.com/advisories/GHSA-2m3w-6mh6-8j3w)
+* Updated React Router, Tauri and the bundled solver dependencies. [#54](https://github.com/nihal1294/chronosolve/pull/54), [#55](https://github.com/nihal1294/chronosolve/pull/55)
+* Preserved support for empty YAML workspaces and merge keys, and adjusted guided tour and help hint placement. [#55](https://github.com/nihal1294/chronosolve/pull/55)
+
+Existing timetable files need no migration.
+
 ## [0.9.0](https://github.com/nihal1294/chronosolve/compare/v0.8.0...v0.9.0) (2026-08-16)
 
 

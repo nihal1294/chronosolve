@@ -1,11 +1,12 @@
 name: release
 
-# Release-please drives versioning. A feature/fix merge to main does NOT cut a
-# release - it opens (or updates) a single "Release vX.Y.Z" PR. The release is cut
-# ONLY when a maintainer merges that Release PR.
+# Release Please opens or updates a release PR on pushes to main. Only merging
+# that PR publishes a release.
 #
-#   - Conventional commits decide the bump: feat -> minor, fix/perf -> patch,
-#     ! or BREAKING CHANGE -> major. build(deps)/chore/docs/ci -> no version change.
+#   - feat -> minor, fix/perf/build(deps) -> patch, breaking changes -> major.
+#     Use build(deps-dev) for development-only updates. Those, unrelated builds,
+#     chores, docs and CI changes do not trigger a release on their own.
+#     release-please-config.json selects the visible changelog sections.
 #   - Merging the Release PR bumps every release-managed version surface (the
 #     extra-files in release-please-config.json: npm/Cargo/Python manifests AND
 #     their lockfiles, tauri.conf.json, UI + server version constants) and updates
