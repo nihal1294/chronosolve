@@ -52,7 +52,7 @@ export const HINT_TOPICS: HelpTopic[] = [
     anchor: "dashboard-pipeline",
     title: "Scheduling pipeline",
     blurb: "The three stages from data to a solved schedule - each card jumps to that step.",
-    side: "over",
+    side: "bottom",
     hint: true,
   },
 
@@ -80,7 +80,7 @@ export const HINT_TOPICS: HelpTopic[] = [
     anchor: "constraints-hard",
     title: "Hard rules",
     blurb: "Rules every timetable must satisfy - the scheduler will never break these.",
-    side: "over",
+    side: "bottom",
     hint: true,
   },
   {
@@ -106,7 +106,7 @@ export const HINT_TOPICS: HelpTopic[] = [
     anchor: "solver-state",
     title: "Live progress",
     blurb: "The current phase and the best timetable found so far, with quality and export once it finishes.",
-    side: "over",
+    side: "bottom",
     hint: true,
   },
 
@@ -124,7 +124,7 @@ export const HINT_TOPICS: HelpTopic[] = [
     anchor: "timetable-grid",
     title: "The schedule",
     blurb: "The solved week. Click a session to inspect it, then pin the ones you want to keep.",
-    side: "over",
+    side: "bottom",
     hint: true,
   },
 
@@ -134,7 +134,7 @@ export const HINT_TOPICS: HelpTopic[] = [
     anchor: "settings-appearance",
     title: "Appearance",
     blurb: "Choose a theme or follow your system.",
-    side: "over",
+    side: "bottom",
     hint: true,
   },
   {
@@ -142,7 +142,7 @@ export const HINT_TOPICS: HelpTopic[] = [
     anchor: "settings-scheduler",
     title: "Solver limits",
     blurb: "How long the scheduler searches before returning its best timetable.",
-    side: "over",
+    side: "bottom",
     hint: true,
   },
 ];

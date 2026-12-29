@@ -81,7 +81,7 @@ export const TOUR_TOPICS: HelpTopic[] = [
     title: "1. Add your data",
     blurb:
       "Import courses, instructors, rooms and groups from CSV - or load the bundled template to explore. Edit as tables or raw YAML.",
-    side: "over",
+    side: "bottom",
     tourOrder: 3,
   },
   {
@@ -91,7 +91,7 @@ export const TOUR_TOPICS: HelpTopic[] = [
     title: "2. Set the rules",
     blurb:
       "Toggle the hard rules the scheduler must satisfy, and weight the soft preferences it should optimize for.",
-    side: "over",
+    side: "bottom",
     tourOrder: 4,
   },
   {
@@ -101,7 +101,7 @@ export const TOUR_TOPICS: HelpTopic[] = [
     title: "3. Run the scheduler",
     blurb:
       "Start the optimizer and watch it converge live - the best timetable improves as it runs, and you can halt anytime.",
-    side: "over",
+    side: "bottom",
     tourOrder: 5,
   },
   {
@@ -111,7 +111,7 @@ export const TOUR_TOPICS: HelpTopic[] = [
     title: "4. View and edit your timetable",
     blurb:
       "Your solved schedule appears here - view it by class, teacher or room, filter it, then drag sessions, change rooms, and lock what must stay. Unplace a session to hand that decision back, and re-run the scheduler anytime to rebuild everything around your locks.",
-    side: "over",
+    side: "bottom",
     tourOrder: 6,
   },
   {

@@ -116,7 +116,7 @@ The first launch can take up to a minute while macOS validates the unsigned libr
 
 ### Desktop app (development)
 
-Requires Node 20+, Rust (via [rustup](https://rustup.rs)), and `uv` on PATH - the app spawns the solver sidecar with `uv run` and discovers its port automatically:
+Requires Node 22.22.2+, 24.15+ or 26+, stable Rust (via [rustup](https://rustup.rs)), and `uv` on PATH - the app spawns the solver sidecar with `uv run` and discovers its port automatically:
 
 ```bash
 cd app

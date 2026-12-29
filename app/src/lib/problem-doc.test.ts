@@ -50,8 +50,16 @@ describe("parseDoc / serializeDoc", () => {
     expect(reparsed.rooms).toEqual([{ id: "r1", capacity: 40 }]);
   });
 
+  it("expands merge keys without treating YAML 1.2 names as booleans", () => {
+    const doc = parseDoc("defaults: &defaults {capacity: 30}\nrooms: [{<<: *defaults, id: NO}]");
+    expect(doc.rooms).toEqual([{ id: "NO", capacity: 30 }]);
+    expect(parseDoc(serializeDoc(doc))).toEqual(doc);
+  });
+
   it("parses empty text to an empty doc and rejects non-mapping documents", () => {
     expect(parseDoc("")).toEqual({});
+    expect(parseDoc("  # No entries yet\n")).toEqual({});
+    expect(() => parseDoc("teachers: []\n---\nrooms: []")).toThrow(/single|one/i);
     expect(() => parseDoc("- just\n- a list\n")).toThrow(/mapping/i);
   });
 });

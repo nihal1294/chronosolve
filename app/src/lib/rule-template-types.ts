@@ -4,16 +4,7 @@
 import type { ProblemDoc } from "./problem-doc";
 
 export type ParamKind =
-  | "subject"
-  | "teacher"
-  | "group"
-  | "room"
-  | "subjects"
-  | "slots"
-  | "tags"
-  | "day"
-  | "half"
-  | "number";
+  "subject" | "teacher" | "group" | "room" | "subjects" | "slots" | "tags" | "day" | "half" | "number";
 
 export interface ParamDef {
   key: string;
