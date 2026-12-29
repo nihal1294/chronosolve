@@ -50,7 +50,7 @@ describe("tooltipPosition", () => {
   });
 
   it("drops below the element by default", () => {
-    expect(tooltipPosition(rect, "over", vp)).toEqual({ top: 150, left: 100 });
+    expect(tooltipPosition(rect, undefined, vp)).toEqual({ top: 150, left: 100 });
   });
 
   it("clamps so the tooltip never spills off the right edge", () => {

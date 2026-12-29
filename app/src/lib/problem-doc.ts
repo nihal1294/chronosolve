@@ -1,4 +1,17 @@
-import { load as yamlLoad, dump as yamlDump } from "js-yaml";
+import {
+  CORE_SCHEMA,
+  dump as yamlDump,
+  loadAll,
+  mergeTag,
+  timestampTag,
+  binaryTag,
+  omapTag,
+  pairsTag,
+  setTag,
+} from "js-yaml";
+
+// Preserve the tags supported by existing workspaces alongside YAML 1.2 scalar rules.
+const problemSchema = CORE_SCHEMA.withTags(mergeTag, timestampTag, binaryTag, omapTag, pairsTag, setTag);
 
 /** The problem document is the raw YAML mapping (snake_case keys), kept
     intact so fields the editors don't know about survive every update. */
@@ -11,7 +24,9 @@ export type Entity = { id: string } & Record<string, unknown>;
 /** Parse YAML text into a problem doc. Empty text becomes an empty doc;
     a non-mapping document (list/scalar) is rejected. */
 export function parseDoc(yamlText: string): ProblemDoc {
-  const value = yamlLoad(yamlText);
+  const documents = loadAll(yamlText, { schema: problemSchema });
+  if (documents.length > 1) throw new Error("Expected a single YAML document");
+  const [value] = documents;
   if (value === null || value === undefined) return {};
   if (typeof value !== "object" || Array.isArray(value)) {
     throw new Error("Problem definition must be a YAML mapping");

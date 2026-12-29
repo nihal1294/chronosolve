@@ -1,14 +1,7 @@
 import { AlertTriangle, CheckCircle2, Clock, Cpu, Loader2, type LucideIcon } from "lucide-react";
 
 export type SolverPhase =
-  | "idle"
-  | "solving"
-  | "polishing"
-  | "optimal"
-  | "feasible"
-  | "infeasible"
-  | "timeout"
-  | "error";
+  "idle" | "solving" | "polishing" | "optimal" | "feasible" | "infeasible" | "timeout" | "error";
 
 interface SolverStateCardProps {
   phase: SolverPhase;
