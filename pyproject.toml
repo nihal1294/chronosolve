@@ -8,18 +8,18 @@ authors = [{ name = "Nihal Rao" }]
 readme = "README.md"
 dependencies = [
     "ortools==9.15.6755",
-    "pydantic==2.12.5",
-    "pyyaml==6.0.3",
-    "typer==0.24.1",
-    "rich==14.3.3",
-    "fastapi==0.135.1",
-    "uvicorn==0.41.0",
-    "sse-starlette==3.3.2",
+    "pydantic==2.14.4",
+    "pyyaml==6.0.5",
+    "typer==0.30.3",
+    "rich==15.0.0",
+    "fastapi==0.170.1",
+    "uvicorn==0.58.0",
+    "sse-starlette==5.0.0",
 ]
 
 [dependency-groups]
-dev = ["pytest==9.0.3", "pytest-cov==7.0.0", "ruff==0.15.5", "httpx==0.28.1"]
-packaging = ["pyinstaller==6.21.0"]
+dev = ["pytest==9.2.0", "pytest-cov==7.1.0", "ruff==0.17.8", "httpx2==2.18.4"]
+packaging = ["pyinstaller==6.22.3"]
 
 [project.scripts]
 timetable = "timetable_solver.cli:app"
