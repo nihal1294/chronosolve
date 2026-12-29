@@ -86,7 +86,7 @@ Library usage:
 from timetable_solver import load_problem, solve, score_schedule
 
 problem = load_problem("my_school.yaml")
-result = solve(problem, time_limit=60)   # refine=True adds annealing
+result = solve(problem, time_limit=60)  # refine=True adds annealing
 print(result.status, result.quality_score)
 ```
 
